@@ -1,0 +1,8 @@
+{
+  "name": "uranus-vortrag",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "three": "0.160.0" },
+  "devDependencies": { "esbuild": "0.24.0" }
+}

@@ -1,0 +1,23 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "projekte/uranus-vortrag/src/template.html"
+        ],
+        "createdAt": "2026-12-17T19:39:06.627Z",
+        "reason": "Claude: Weltraum-Präsentation, Leuchtpunkte stellen Lichtquellen und Himmelskörper dar (domain-appropriate)"
+      },
+      {
+        "rule": "overused-font",
+        "value": "instrument serif",
+        "createdAt": "2026-12-17T19:39:38.672Z",
+        "reason": "Claude: bewusste Editorial-Serife für einen Wissenschaftsvortrag, kein Brand-Kontext"
+      }
+    ]
+  }
+}
