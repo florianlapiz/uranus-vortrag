@@ -14,4 +14,5 @@ const js = res.outputFiles[0].text.replace(/<\/script/gi, '<\\/script');
 const html = readFileSync('src/template.html', 'utf8')
   .replace('<!--BUNDLE-->', () => `<script>${js}</script>`);
 writeFileSync('uranus-vortrag.html', html);
+writeFileSync('index.html', html); // Startseite für GitHub Pages
 console.log('uranus-vortrag.html', (html.length / 1024).toFixed(0), 'KB');
